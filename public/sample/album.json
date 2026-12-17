@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "wish": "圣诞快乐\n愿这个冬天，温暖常伴。\n愿新的一年，平安喜乐。",
+  "memories": [
+    {
+      "id": "m01",
+      "title": "回忆 01",
+      "alt": "照片占位 01",
+      "caption": "在这里写下这张照片的故事。",
+      "width": 1,
+      "height": 1,
+      "thumbKey": "blank",
+      "displayKey": "blank"
+    },
+    {
+      "id": "m02",
+      "title": "回忆 02",
+      "alt": "照片占位 02",
+      "caption": "在这里写下这张照片的故事。",
+      "width": 1,
+      "height": 1,
+      "thumbKey": "blank",
+      "displayKey": "blank"
+    },
+    {
+      "id": "m03",
+      "title": "回忆 03",
+      "alt": "照片占位 03",
+      "caption": "在这里写下这张照片的故事。",
+      "width": 1,
+      "height": 1,
+      "thumbKey": "blank",
+      "displayKey": "blank"
+    },
+    {
+      "id": "m04",
+      "title": "回忆 04",
+      "alt": "照片占位 04",
+      "caption": "在这里写下这张照片的故事。",
+      "width": 1,
+      "height": 1,
+      "thumbKey": "blank",
+      "displayKey": "blank"
+    },
+    {
+      "id": "m05",
+      "title": "回忆 05",
+      "alt": "照片占位 05",
+      "caption": "在这里写下这张照片的故事。",
+      "width": 1,
+      "height": 1,
+      "thumbKey": "blank",
+      "displayKey": "blank"
+    },
+    {
+      "id": "m06",
+      "title": "回忆 06",
+      "alt": "照片占位 06",
+      "caption": "在这里写下这张照片的故事。",
+      "width": 1,
+      "height": 1,
+      "thumbKey": "blank",
+      "displayKey": "blank"
+    },
+    {
+      "id": "m07",
+      "title": "回忆 07",
+      "alt": "照片占位 07",
+      "caption": "在这里写下这张照片的故事。",
+      "width": 1,
+      "height": 1,
+      "thumbKey": "blank",
+      "displayKey": "blank"
+    },
+    {
+      "id": "m08",
+      "title": "回忆 08",
+      "alt": "照片占位 08",
+      "caption": "在这里写下这张照片的故事。",
+      "width": 1,
+      "height": 1,
+      "thumbKey": "blank",
+      "displayKey": "blank"
+    }
+  ]
+}
